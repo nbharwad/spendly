@@ -1,0 +1,181 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions | Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .legal-page {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+    }
+
+    .legal-card {
+        background: var(--paper-card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 2.5rem;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+    }
+
+    .legal-kicker {
+        display: inline-block;
+        background: var(--accent-light);
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 0.35rem 0.85rem;
+        border-radius: 999px;
+        margin-bottom: 1.25rem;
+    }
+
+    .legal-title {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.1;
+        color: var(--ink);
+        margin-bottom: 1rem;
+    }
+
+    .legal-intro,
+    .legal-updated,
+    .legal-section p,
+    .legal-section li {
+        color: var(--ink-muted);
+    }
+
+    .legal-intro {
+        font-size: 1rem;
+        line-height: 1.8;
+        margin-bottom: 0.75rem;
+    }
+
+    .legal-updated {
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+    }
+
+    .legal-section + .legal-section {
+        margin-top: 2rem;
+    }
+
+    .legal-section h2 {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .legal-section p + p,
+    .legal-section ul {
+        margin-top: 0.9rem;
+    }
+
+    .legal-section ul {
+        padding-left: 1.25rem;
+        line-height: 1.8;
+    }
+
+    @media (max-width: 600px) {
+        .legal-page {
+            padding: 2.5rem 1rem;
+        }
+
+        .legal-card {
+            padding: 1.5rem;
+        }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="legal-page">
+    <div class="legal-card">
+        <div class="legal-kicker">Spendly Legal</div>
+        <h1 class="legal-title">Terms and Conditions</h1>
+        <p class="legal-intro">
+            These Terms and Conditions govern your access to and use of Spendly, a personal expense tracking service
+            designed to help individuals record, organize, and review their financial activity.
+        </p>
+        <p class="legal-updated">Last updated: March 27, 2026</p>
+
+        <section class="legal-section">
+            <h2>Acceptance of Terms</h2>
+            <p>
+                By accessing or using Spendly, you agree to be bound by these Terms and Conditions. If you do not agree
+                with these terms, you should not use the service.
+            </p>
+            <p>
+                You are responsible for ensuring that your use of Spendly complies with all applicable laws,
+                regulations, and internal policies that apply to you.
+            </p>
+        </section>
+
+        <section class="legal-section">
+            <h2>Use of Service</h2>
+            <p>
+                Spendly is provided for personal, non-commercial expense tracking and budgeting support. You may use the
+                service to log transactions, review spending patterns, and manage your own financial records.
+            </p>
+            <ul>
+                <li>You must provide accurate information to the extent needed for the service to function properly.</li>
+                <li>You must keep your account credentials secure and confidential.</li>
+                <li>You may not use Spendly to upload unlawful, harmful, misleading, or fraudulent content.</li>
+                <li>You may not attempt to disrupt, reverse engineer, or misuse the platform or its infrastructure.</li>
+            </ul>
+            <p>
+                Spendly is an informational tool only and does not provide financial, accounting, tax, or legal advice.
+            </p>
+        </section>
+
+        <section class="legal-section">
+            <h2>User Data</h2>
+            <p>
+                You retain responsibility for the information you enter into Spendly, including transaction details,
+                categories, notes, and other personal finance records.
+            </p>
+            <p>
+                By using the service, you authorize Spendly to store and process your data as necessary to operate the
+                app, maintain account functionality, improve reliability, and support core features.
+            </p>
+            <p>
+                You should avoid storing highly sensitive financial secrets or any data you are not comfortable managing
+                within a personal expense tracking application.
+            </p>
+        </section>
+
+        <section class="legal-section">
+            <h2>Limitations of Liability</h2>
+            <p>
+                Spendly is provided on an "as is" and "as available" basis without warranties of any kind, whether
+                express or implied. We do not guarantee uninterrupted availability, perfect accuracy, or error-free
+                operation.
+            </p>
+            <p>
+                To the fullest extent permitted by law, Spendly and its operators will not be liable for indirect,
+                incidental, special, consequential, or punitive damages, including loss of data, financial loss,
+                business interruption, or decisions made based on information stored in the service.
+            </p>
+            <p>
+                You are responsible for reviewing your records and maintaining any backups or exports you consider
+                necessary.
+            </p>
+        </section>
+
+        <section class="legal-section">
+            <h2>Changes to Terms</h2>
+            <p>
+                We may update these Terms and Conditions from time to time to reflect product changes, legal
+                requirements, or operational needs. When updates are made, the revised version will be posted on this
+                page with an updated effective date.
+            </p>
+            <p>
+                Your continued use of Spendly after any updated terms are posted constitutes acceptance of those revised
+                terms.
+            </p>
+        </section>
+    </div>
+</section>
+{% endblock %}
