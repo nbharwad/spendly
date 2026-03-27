@@ -1,0 +1,170 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy | Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .legal-page {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+    }
+
+    .legal-card {
+        background: var(--paper-card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 2.5rem;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+    }
+
+    .legal-kicker {
+        display: inline-block;
+        background: var(--accent-light);
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 0.35rem 0.85rem;
+        border-radius: 999px;
+        margin-bottom: 1.25rem;
+    }
+
+    .legal-title {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.1;
+        color: var(--ink);
+        margin-bottom: 1rem;
+    }
+
+    .legal-intro,
+    .legal-updated,
+    .legal-section p,
+    .legal-section li {
+        color: var(--ink-muted);
+    }
+
+    .legal-intro {
+        font-size: 1rem;
+        line-height: 1.8;
+        margin-bottom: 0.75rem;
+    }
+
+    .legal-updated {
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+    }
+
+    .legal-section + .legal-section {
+        margin-top: 2rem;
+    }
+
+    .legal-section h2 {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .legal-section p + p,
+    .legal-section ul {
+        margin-top: 0.9rem;
+    }
+
+    .legal-section ul {
+        padding-left: 1.25rem;
+        line-height: 1.8;
+    }
+
+    @media (max-width: 600px) {
+        .legal-page {
+            padding: 2.5rem 1rem;
+        }
+
+        .legal-card {
+            padding: 1.5rem;
+        }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="legal-page">
+    <div class="legal-card">
+        <div class="legal-kicker">Spendly Legal</div>
+        <h1 class="legal-title">Privacy Policy</h1>
+        <p class="legal-intro">
+            This Privacy Policy explains how Spendly collects, uses, stores, and protects information provided through
+            our personal expense tracking service.
+        </p>
+        <p class="legal-updated">Last updated: March 27, 2026</p>
+
+        <section class="legal-section">
+            <h2>Data We Collect</h2>
+            <p>
+                Spendly may collect information you provide directly when using the app, including account details,
+                expense entries, categories, notes, dates, and other information needed to organize your personal
+                financial activity.
+            </p>
+            <p>
+                We may also collect limited technical data such as browser type, device information, and usage activity
+                necessary to maintain performance, reliability, and security.
+            </p>
+        </section>
+
+        <section class="legal-section">
+            <h2>How We Use Your Data</h2>
+            <p>
+                We use your data to operate the service, display your expense history, improve app functionality, and
+                support account-related features such as authentication, navigation, and core product performance.
+            </p>
+            <ul>
+                <li>To store and display your personal expense records.</li>
+                <li>To help you organize, review, and analyze spending activity.</li>
+                <li>To maintain system security, monitor errors, and improve reliability.</li>
+                <li>To communicate important updates related to the service when necessary.</li>
+            </ul>
+        </section>
+
+        <section class="legal-section">
+            <h2>Data Storage</h2>
+            <p>
+                Information submitted to Spendly is stored and processed as needed to provide the service. We take
+                reasonable measures to protect stored data, but no storage or transmission method can be guaranteed to
+                be completely secure.
+            </p>
+            <p>
+                You are responsible for maintaining the confidentiality of your account access and for reviewing the
+                personal financial information you choose to store in the app.
+            </p>
+        </section>
+
+        <section class="legal-section">
+            <h2>Third Party Services</h2>
+            <p>
+                Spendly may rely on third party services for infrastructure, hosting, analytics, fonts, or other
+                operational support. Those providers may process limited technical information as required to deliver
+                their services.
+            </p>
+            <p>
+                We are not responsible for the separate privacy practices of third party providers. You should review
+                their policies when those services materially affect your use of the app.
+            </p>
+        </section>
+
+        <section class="legal-section">
+            <h2>Contact Us</h2>
+            <p>
+                If you have questions about this Privacy Policy or how your information is handled within Spendly,
+                please contact the app operator or site administrator through the support channel made available to you.
+            </p>
+            <p>
+                If this policy changes, the updated version will be published on this page with a revised effective
+                date.
+            </p>
+        </section>
+    </div>
+</section>
+{% endblock %}
